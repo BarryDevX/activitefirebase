@@ -1,0 +1,29 @@
+name: activite_firebase
+description: Application de gestion des rédacteurs pour Magazine Infos
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+  cupertino_icons: ^1.0.5
+
+  # Firebase
+  firebase_core: ^2.18.0        # initialisation de Firebase
+  cloud_firestore: ^4.9.0       # Firestore (CRUD)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/cover.jpg

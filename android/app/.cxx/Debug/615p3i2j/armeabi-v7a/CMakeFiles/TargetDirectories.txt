@@ -1,0 +1,2 @@
+C:/Users/User/StudioProjects/activite_firebase/android/app/.cxx/Debug/615p3i2j/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/User/StudioProjects/activite_firebase/android/app/.cxx/Debug/615p3i2j/armeabi-v7a/CMakeFiles/rebuild_cache.dir
